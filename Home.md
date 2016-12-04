@@ -1,0 +1,2 @@
+# Talk
+Talk is laravel 5 based user conversation(inbox) system. You may use it different type of purpose like messaging, inbox, conversations, chat and many more. Its easy to use. You can integrate it with your laravel project within few minutes.
